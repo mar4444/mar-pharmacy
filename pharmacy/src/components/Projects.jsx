@@ -1,16 +1,21 @@
+import ecommerce from "../assets/ecommerce.PNG";
+
 const projects = [
   {
     title: "E-commerce App",
+    image: ecommerce,
     description:
       "Online store built with React and Node.js",
   },
   {
     title: "Inventory System",
+    image: ecommerce,
     description:
       "Manage products and stock",
   },
   {
     title: "Blog Platform",
+    image: ecommerce,
     description:
       "Users can publish articles",
   },
@@ -36,6 +41,12 @@ const Projects = () => {
               <h3 className="text-2xl font-semibold mb-3">
                 {project.title}
               </h3>
+
+              <img
+                src={project.image}
+                alt={project.title}
+                className="rounded-lg mb-4"
+              />
 
               <p>{project.description}</p>
             </div>

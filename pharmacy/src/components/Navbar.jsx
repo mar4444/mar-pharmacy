@@ -1,33 +1,47 @@
-const Navbar = () => {
+import { useState } from "react";
+import { FaMoon, FaSun } from "react-icons/fa";
+import { HiMenu, HiX } from "react-icons/hi";
+
+const Navbar = ({ darkMode, setDarkMode }) => {
+    const [menuOpen, setMenuOpen] = useState(false);
+
   return (
-    <nav className="fixed top-0 w-full bg-white shadow-md z-50">
+    <nav className="fixed w-full bg-white dark:bg-gray-800 shadow z-50">
       <div className="max-w-6xl mx-auto flex justify-between items-center p-5">
         <h1 className="text-2xl font-bold">
           Martin
         </h1>
 
-        <ul className="flex gap-6">
-          <li>
-            <a href="#home">Home</a>
-          </li>
+        <div className="hidden md:flex gap-6">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
 
-          <li>
-            <a href="#about">About</a>
-          </li>
+          <button
+            className="cursor-pointer"
+            onClick={() => setDarkMode(!darkMode)}
+          >
+            {darkMode ? <FaSun /> : <FaMoon />}
+          </button>
+        </div>
 
-          <li>
-            <a href="#skills">Skills</a>
-          </li>
-
-          <li>
-            <a href="#projects">Projects</a>
-          </li>
-
-          <li>
-            <a href="#contact">Contact</a>
-          </li>
-        </ul>
+        <button
+          className="md:hidden"
+          onClick={() => setMenuOpen(!menuOpen)}
+        >
+          {menuOpen ? <HiX size={30} /> : <HiMenu size={30} />}
+        </button>
       </div>
+
+      {menuOpen && (
+        <div className="md:hidden flex flex-col p-4 gap-4 bg-white dark:bg-gray-800">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      )}
     </nav>
   );
 };

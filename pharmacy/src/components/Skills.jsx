@@ -19,7 +19,7 @@ const Skills = () => {
           Skills
         </h2>
 
-        <div className="flex flex-wrap gap-4">
+        {/* <div className="flex flex-wrap gap-4">
           {skills.map((skill) => (
             <div
               key={skill}
@@ -28,6 +28,24 @@ const Skills = () => {
               {skill}
             </div>
           ))}
+        </div> */}
+
+        <div className="grid md:grid-cols-4 gap-6">
+            {skills.map((skill) => (
+                <div
+                key={skill}
+                className="
+                    bg-white
+                    dark:bg-gray-800
+                    shadow-lg
+                    rounded-lg
+                    p-6
+                    hover:scale-105
+                    transition"
+                >
+                {skill}
+                </div>
+            ))}
         </div>
       </div>
     </section>
