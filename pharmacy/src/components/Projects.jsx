@@ -27,7 +27,7 @@ const Projects = () => {
       id="projects"
       className="min-h-screen flex items-center"
     >
-      <div className="max-w-6xl mx-auto p-10">
+      <div className="max-w-6xl mx-auto p-10 border-gray-200 rounded-2xl shadow-2xl">
         <h2 className="text-4xl font-bold mb-8">
           Projects
         </h2>

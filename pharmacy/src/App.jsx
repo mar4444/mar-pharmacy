@@ -17,7 +17,7 @@ function App() {
         className={
           darkMode
             ? "bg-gray-900 text-white min-h-screen"
-            : "bg-white text-black min-h-screen"
+            : "bg-blue-50 text-black min-h-screen"
         }
       >
         <Navbar
