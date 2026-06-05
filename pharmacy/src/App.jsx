@@ -12,7 +12,14 @@ function App() {
 
   return (
     <div className={darkMode ? "dark" : ""}>
-      <div className="bg-white dark:bg-gray-900 dark:text-white min-h-screen transition-all duration-300">
+      <div 
+        // className="bg-white dark:bg-gray-900 dark:text-white min-h-screen transition-all duration-300"
+        className={
+          darkMode
+            ? "bg-gray-900 text-white min-h-screen"
+            : "bg-white text-black min-h-screen"
+        }
+      >
         <Navbar
           darkMode={darkMode}
           setDarkMode={setDarkMode}

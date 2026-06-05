@@ -6,7 +6,14 @@ const Navbar = ({ darkMode, setDarkMode }) => {
     const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="fixed w-full bg-white dark:bg-gray-800 shadow z-50">
+    <nav 
+        // className="fixed w-full bg-white shadow z-50"
+        className={
+          darkMode
+            ? "border-b border-gray-700 shadow-md fixed w-full bg-gray-800 text-white"
+            : "border-b border-gray-200 shadow-md fixed w-full bg-white text-black"
+        }
+    >
       <div className="max-w-6xl mx-auto flex justify-between items-center p-5">
         <h1 className="text-2xl font-bold">
           Martin

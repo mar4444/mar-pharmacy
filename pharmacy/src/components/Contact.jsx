@@ -4,7 +4,7 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="min-h-screen bg-gray-100 flex items-center"
+      className="min-h-screen flex items-center"
     >
         
       <div className="max-w-5xl mx-auto text-center">
