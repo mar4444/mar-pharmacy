@@ -1,4 +1,6 @@
 import ecommerce from "../assets/ecommerce.PNG";
+import inventory from "../assets/Capture.PNG";
+import blog from "../assets/Capture2.PNG";
 
 const projects = [
   {
@@ -9,13 +11,13 @@ const projects = [
   },
   {
     title: "Inventory System",
-    image: ecommerce,
+    image: inventory,
     description:
       "Manage products and stock",
   },
   {
     title: "Blog Platform",
-    image: ecommerce,
+    image: blog,
     description:
       "Users can publish articles",
   },
