@@ -34,21 +34,25 @@ const Navbar = ({ darkMode, setDarkMode }) => {
         </div>
 
         <button
-          className="md:hidden"
+          className="md:hidden cursor-pointer"
           onClick={() => setMenuOpen(!menuOpen)}
         >
           {menuOpen ? <HiX size={30} /> : <HiMenu size={30} />}
         </button>
       </div>
 
-      {menuOpen && (
-        <div className="md:hidden flex flex-col p-4 gap-4 bg-white dark:bg-gray-800">
+      
+        <div 
+          // className="md:hidden flex flex-col p-4 gap-4 bg-white dark:bg-gray-800"
+          className={`md:hidden flex flex-col px-6 rounded-b-lg gap-4 text-white bg-white dark:bg-gray-800 overflow-hidden transition-all duration-500 ${
+            menuOpen ? "max-h-60 py-8" : "max-h-0"
+          }`}
+        >
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </div>
-      )}
     </nav>
   );
 };
